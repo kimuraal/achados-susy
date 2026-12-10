@@ -1,3 +1,4 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta property="og:title" content="Achados da Susy"><link rel="icon" href="fotos/m/perfil.jpg"></head><body>
 <title>Achados da Susy</title>
 <style>
 :root{--bg:#fff7f2;--fg:#2b2b2b;--mut:#6b6b6b;--card:#fff;--line:#f0dcd2;--sh:#EE4D2D;--ml:#2D3277;--mly:#FFE600}
@@ -485,3 +486,4 @@ footer{text-align:center;color:var(--mut);font-size:12px;margin-top:20px}
 <button id="mais" class="mais" type="button">Ver mais ofertas (37)</button>
 <footer>Preços e estoque podem mudar a qualquer momento. Links de afiliado.</footer></div>
 <script>const q=document.getElementById('q'),v=document.getElementById('vazio'),n=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();q.addEventListener('input',()=>{const t=n(q.value.trim());let k=0;document.querySelectorAll('.card').forEach(c=>{const ok=t?n(c.dataset.q).includes(t):!c.classList.contains('extra')||aberto;c.style.display=ok?'flex':'none';if(ok)k++});v.hidden=k>0;if(m)m.hidden=!!t||aberto});let aberto=false;const m=document.getElementById('mais');if(m)m.addEventListener('click',()=>{aberto=true;document.querySelectorAll('.extra').forEach(c=>c.style.display='flex');m.hidden=true});</script>
+</body></html>
